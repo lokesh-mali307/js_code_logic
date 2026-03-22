@@ -1,12 +1,50 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Document</title>
-</head>
-<body>
-    
-</body>
-<script src="frist.js"></script>
+    <style>
+      .slider {
+        width: 600px;
+        overflow: hidden;
+        position: relative;
+      }
+
+      .slides {
+        display: flex;
+        transition: transform 0.5s ease;
+      }
+
+      .slides img {
+        width: 600px;
+      }
+
+      button {
+        position: absolute;
+        top: 50%;
+        transform: translateY(-50%);
+      }
+
+      #prev {
+        left: 10px;
+      }
+      #next {
+        right: 10px;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="slider">
+      <div class="slides">
+        <img src="https://picsum.photos/id/1015/600/300" />
+        <img src="https://picsum.photos/id/1016/600/300" />
+        <img src="https://picsum.photos/id/1018/600/300" />
+      </div>
+
+      <button id="prev">Prev</button>
+      <button id="next">Next</button>
+    </div>
+  </body>
+  <script src="frist.js"></script>
 </html>
